@@ -1,0 +1,26 @@
+# Christina Dearman
+
+**Long Arm Creative** · *Technology that gives you back to real life.*
+
+I design and build AI systems, tools and sites that take on the repetitive machine work, so the people using them get their time and attention back. Fifteen years in CRM and marketing operations; these days mostly AI orchestration: getting several models and tools to cooperate on real work, reliably, with a person still clearly in charge.
+
+🌐 [longarmcreative.com](https://longarmcreative.com) · 💼 [LinkedIn](https://www.linkedin.com/in/christinadearman/) · ✉️ christina@longarmcreative.com
+
+## Showcases
+
+The working code for these projects is private. Each showcase explains the problem, the architecture and the design decisions.
+
+| Project | What it is |
+|---|---|
+| [AI operating layer](https://github.com/Dearmandev/ai-operating-layer-showcase) | ~26 coordinated agents and modes that brief consultants each morning, catch dropped commitments and review calls, with production guardrails throughout |
+| [Jobbinator](https://github.com/Dearmandev/jobbinator-showcase) | A multi-agent job hunt assistant that verifies employers, scores fit with receipts and drafts applications from real facts only |
+| [Svenska kort](https://github.com/Dearmandev/svenska-kort-showcase) | Printable Swedish flash card decks and games, hosted by Moppe, a cat drawn entirely by code |
+
+## How I build
+
+- **Human in the loop by default.** My systems draft, sort and check. They don't send, post, book or buy on their own.
+- **Evals from the start.** Graded behaviour tests: "the writer invents nothing", "the scorer ignores prompt injection".
+- **Platform-neutral cores.** Data and logic live somewhere stable; the AI layer can be swapped.
+- **Lean on tokens.** Built so a developer opening it later finds a tight ship, not bloat.
+
+**Tools:** Claude Code · Claude Cowork · MCP connectors · Salesforce (Flow, SOQL) · HubSpot · Marketo · Python · TypeScript · Cloudflare
