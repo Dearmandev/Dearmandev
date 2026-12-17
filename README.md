@@ -15,6 +15,7 @@ The working code for these projects is private. Each showcase explains the probl
 | [AI operating layer](https://github.com/Dearmandev/ai-operating-layer-showcase) | ~26 coordinated agents and modes that brief consultants each morning, catch dropped commitments and review calls, with production guardrails throughout | [Demo](https://dearmandev.github.io/ai-operating-layer-showcase/) |
 | [Jobbinator](https://github.com/Dearmandev/jobbinator-showcase) | A multi-agent job hunt assistant that verifies employers, scores fit with receipts and drafts applications from real facts only | [Demo](https://longarmcreative.com/demos/jobbinator/) |
 | [Svenska kort](https://github.com/Dearmandev/svenska-kort-showcase) | Printable Swedish flash card decks and games, hosted by Moppe, a cat drawn entirely by code | [Images](https://github.com/Dearmandev/svenska-kort-showcase) |
+| [Minnesdagar](https://github.com/Dearmandev/minnesdagar-showcase) | A picture diary for an iPad that files AirDropped photos in a colour-coded Swedish calendar and reads the captions aloud, with nothing ever leaving the device | [Demo](https://dearmandev.github.io/minnesdagar-showcase/demo/) |
 
 ## How I build
 
