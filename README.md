@@ -4,7 +4,7 @@
 
 I design and build AI systems, tools and sites that take on the repetitive machine work, so the people using them get their time and attention back. Fifteen years in CRM and marketing operations; these days mostly AI orchestration: getting several models and tools to cooperate on real work, reliably, with a person still clearly in charge.
 
-🌐 [longarmcreative.com](https://longarmcreative.com) · 💼 [LinkedIn](https://www.linkedin.com/in/christinadearman/) · ✉️ christina@longarmcreative.com
+🌐 [longarmcreative.com](https://longarmcreative.com) · 💼 [LinkedIn](https://www.linkedin.com/in/christinadearman/) · ✉️ christina@longarmcreative.com · ☕ [Buy me a coffee](https://buymeacoffee.com/longarmcreative)
 
 ## Showcases
 
@@ -22,6 +22,10 @@ The working code for these projects is private. Each showcase explains the probl
 | Project | What it is | Try it |
 |---|---|---|
 | [Ada Bonks Everything](https://github.com/Dearmandev/bonkgame) | A silly co-op browser game about a wobbly senior dog on slippery floors, built in less than a day. Code is open. | [Play](https://dearmandev.github.io/bonkgame/) |
+
+## Support the free work
+
+Some of what's here, like Minnesdagar and Ada Bonks Everything, is free for anyone to use. If something helped you or made you smile, you're welcome to [buy me a coffee](https://buymeacoffee.com/longarmcreative). It's entirely optional, and thank you.
 
 ## How I build
 
