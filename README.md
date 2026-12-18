@@ -17,6 +17,12 @@ The working code for these projects is private. Each showcase explains the probl
 | [Svenska kort](https://github.com/Dearmandev/svenska-kort-showcase) | Printable Swedish flash card decks and games, hosted by Moppe, a cat drawn entirely by code | [Images](https://github.com/Dearmandev/svenska-kort-showcase) |
 | [Minnesdagar](https://github.com/Dearmandev/minnesdagar-showcase) | A picture diary for an iPad that files AirDropped photos in a colour-coded Swedish calendar and reads the captions aloud, with nothing ever leaving the device | [Demo](https://dearmandev.github.io/minnesdagar-showcase/demo/) |
 
+## Just for fun
+
+| Project | What it is | Try it |
+|---|---|---|
+| [Ada Bonks Everything](https://github.com/Dearmandev/bonkgame) | A silly co-op browser game about a wobbly senior dog on slippery floors, built in less than a day. Code is open. | [Play](https://dearmandev.github.io/bonkgame/) |
+
 ## How I build
 
 - **Human in the loop by default.** My systems draft, sort and check. They don't send, post, book or buy on their own.
